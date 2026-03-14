@@ -1,0 +1,36 @@
+.container{
+  width: 600px;
+  margin: auto;
+  text-align: center;
+}
+
+.form{
+  margin-bottom: 20px;
+}
+
+input{
+  padding: 8px;
+  margin: 5px;
+}
+
+button{
+  padding: 8px 12px;
+  background-color: green;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.delete{
+  background-color: red;
+}
+
+table{
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td{
+  border: 1px solid #ddd;
+  padding: 8px;
+}
